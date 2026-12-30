@@ -11,4 +11,4 @@ I'm a 3rd-year Computer Science student building strong foundations in software 
 - C++ | Python | Git & GitHub | HTML/CSS/JS
 
 ### Connect With Me
-- LinkedIn: [Kirtan Kyada](www.linkedin.com/in/gecgce2024kirtan)
+- LinkedIn: [Kirtan Kyada](https://www.linkedin.com/in/gecgce2024kirtan)
