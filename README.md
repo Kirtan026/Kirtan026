@@ -1,16 +1,14 @@
-## Hi there 👋
+### Hi there! 👋
 
-<!--
-**Kirtan026/Kirtan026** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a 3rd-year Computer Science student building strong foundations in software development and getting started with Open Source.
 
-Here are some ideas to get you started:
+- **Languages:** C++, Python
+- **Core:** Data Structures & Algorithms (DSA)
+- **Currently Learning:** Full-Stack Web Development (and exploring AI)
+- **Goal for 2027:** Contribute meaningfully to Open Source & prepare for GSoC 2027
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Tech I Work With
+- C++ | Python | Git & GitHub | HTML/CSS/JS
+
+### Connect With Me
+- LinkedIn: [Kirtan Kyada](www.linkedin.com/in/gecgce2024kirtan)
